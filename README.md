@@ -4,7 +4,7 @@ const apiKey = "YOUR_API_KEY"; // ← کلید OpenWeatherMap را اینجا ق
 const statusEl = document.getElementById("status");
 const weatherEl = document.getElementById("weather");
 const locBtn = document.getElementById("locBtn");
-const refreshBtn = document.getElementById("refreshBtn");
+const refreshBtn = docment.getElementById("refreshBtn");
 const onlineStateEl = document.getElementById("onlineState");
 
 let lastCoords = null;
